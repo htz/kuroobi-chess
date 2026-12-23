@@ -1,0 +1,13 @@
+[package]
+name = "wasihost"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+
+[dependencies]
+wasmtime = "51.0.1"
+wasm-encoder = { version = "0.264", features = ["wasmparser"] }
+wasmparser = "0.264"
+
+[profile.release]
+opt-level = 3
