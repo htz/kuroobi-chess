@@ -1,0 +1,14 @@
+# Build output
+target/
+*.wasm
+
+# Scratch files and measurement results
+tmp/
+__pycache__/
+
+# Training data (large)
+data/
+
+# Trial weights (only the adopted one is kept as nnue/net.bin)
+nnue/net_*.bin
+nnue/*.pt

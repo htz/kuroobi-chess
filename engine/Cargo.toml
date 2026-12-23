@@ -1,0 +1,30 @@
+[package]
+name = "kuroobi"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only AND MIT"
+
+[lib]
+name = "kuroobi"
+path = "src/lib.rs"
+
+[[bin]]
+name = "kuroobi"
+path = "src/main.rs"
+
+[[bin]]
+name = "verify"
+path = "src/bin/verify.rs"
+
+[[bin]]
+name = "evalconv"
+path = "src/bin/evalconv.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

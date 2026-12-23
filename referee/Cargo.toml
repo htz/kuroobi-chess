@@ -1,0 +1,18 @@
+[package]
+name = "referee"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only AND MIT"
+
+[[bin]]
+name = "referee"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
